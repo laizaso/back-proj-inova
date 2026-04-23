@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres-inova-hacka
+    environment:
+      POSTGRES_USER: pguser
+      POSTGRES_PASSWORD: inovahacka
+      POSTGRES_DB: inovahacka
+    ports:
+      - 5435:5432
+    volumes:
+      - banco-de-dados-inova-hacka:/var/lib/postgresql/data
+
+volumes:
+  banco-de-dados-inova-hacka:
